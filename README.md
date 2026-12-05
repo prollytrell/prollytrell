@@ -13,9 +13,9 @@ By day, I work where security operations, vulnerability management, GRC, and aut
 <a href="https://www.linkedin.com/in/terrell-grenyion"><img src="assets/badges/linkedin.svg" alt="LinkedIn: terrell-grenyion"></a>
 <a href="https://terrellgrenyion.substack.com"><img src="assets/badges/substack.svg" alt="Blog on Substack"></a>
 
-</div>
-
 **Jump to:** [Projects](#projects) · [What I work on](#what-i-work-on) · [Beyond the keyboard](#beyond-the-keyboard) · [Certifications](#certifications)
+
+</div>
 
 ---
 
