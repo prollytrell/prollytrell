@@ -13,7 +13,7 @@ By day, I work where security operations, vulnerability management, GRC, and aut
 <a href="https://www.linkedin.com/in/terrell-grenyion"><img src="assets/brand/linkedin.svg" alt="LinkedIn: terrell-grenyion"></a>
 <a href="https://terrellgrenyion.substack.com"><img src="assets/brand/substack.svg" alt="Blog on Substack"></a>
 
-**Jump to:** [Projects](#projects) · [What I work on](#what-i-work-on) · [Beyond the keyboard](#beyond-the-keyboard) · [Certifications](#certifications)
+**Jump to:** [Projects](#projects) · [What I'm running](#what-im-running) · [What I work on](#what-i-work-on) · [Beyond the keyboard](#beyond-the-keyboard) · [Certifications](#certifications)
 
 </div>
 
@@ -84,6 +84,10 @@ Discovered hidden Linux and Windows hosts, assessed them, and ranked findings by
 
 ### Personal / just because
 I have a habit of turning curiosity into projects. Expect home-lab experiments, custom-PC notes, creator tools, and whatever rabbit hole wins that week. More repos are on the way.
+
+---
+
+## What I'm running
 
 - **🖥️ Main rig:** built for video editing, 3D, gaming and streaming. It also hosts my home lab, with Windows 11 and Fedora on separate drives.
 - **🧰 The original:** my previous build. Its drives moved to the new rig, and it got a fresh Samsung 990 NVMe, Windows 11 and a Wi-Fi 6 card.
