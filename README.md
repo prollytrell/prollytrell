@@ -8,10 +8,10 @@ I investigate threats, automate the repetitive stuff, build things from scratch,
 
 By day, I work where security operations, vulnerability management, GRC, and automation overlap. Outside of that, I'm building Grenyion Advisory, creating cyber and tech content, working out, tinkering with home labs and PCs, and probably planning my next trip.
 
-<a href="https://www.terrellgrenyion.com"><img src="assets/badges/portfolio.svg?v=2" alt="Portfolio: terrellgrenyion.com"></a>
-<a href="https://grenyionadvisory.com"><img src="assets/badges/grenyion-advisory.svg?v=2" alt="Grenyion Advisory: grenyionadvisory.com"></a>
-<a href="https://www.linkedin.com/in/terrell-grenyion"><img src="assets/badges/linkedin.svg?v=2" alt="LinkedIn: terrell-grenyion"></a>
-<a href="https://terrellgrenyion.substack.com"><img src="assets/badges/substack.svg?v=2" alt="Blog on Substack"></a>
+<a href="https://www.terrellgrenyion.com"><img src="assets/brand/portfolio.svg" alt="Portfolio: terrellgrenyion.com"></a>
+<a href="https://grenyionadvisory.com"><img src="assets/brand/grenyion-advisory.svg" alt="Grenyion Advisory: grenyionadvisory.com"></a>
+<a href="https://www.linkedin.com/in/terrell-grenyion"><img src="assets/brand/linkedin.svg" alt="LinkedIn: terrell-grenyion"></a>
+<a href="https://terrellgrenyion.substack.com"><img src="assets/brand/substack.svg" alt="Blog on Substack"></a>
 
 **Jump to:** [Projects](#projects) · [What I work on](#what-i-work-on) · [Beyond the keyboard](#beyond-the-keyboard) · [Certifications](#certifications)
 
@@ -114,12 +114,12 @@ Outside of work, I'm an entrepreneur, a lifelong student, and always diving into
 
 ## Certifications
 
-![Google Cloud Professional Cloud Security Engineer](assets/badges/cert-gcp-pcse.svg?v=2)
-![Google Cloud Professional Security Operations Engineer](assets/badges/cert-gcp-secops.svg?v=2)
-![CompTIA CySA+](assets/badges/cert-cysa.svg?v=2)
-![CompTIA Security+](assets/badges/cert-secplus.svg?v=2)
-![CompTIA CSAP](assets/badges/cert-csap.svg?v=2)
-![Automox Pro](assets/badges/cert-automox.svg?v=2)
-![Tenable MSSP Practitioner](assets/badges/cert-tenable.svg?v=2)
-![SentinelOne Core Support Professional](assets/badges/cert-sentinelone.svg?v=2)
-![In progress: ISACA CISA, 2027](assets/badges/cert-cisa.svg?v=2)
+![Google Cloud Professional Cloud Security Engineer](assets/brand/cert-gcp-pcse.svg)
+![Google Cloud Professional Security Operations Engineer](assets/brand/cert-gcp-secops.svg)
+![CompTIA CySA+](assets/brand/cert-cysa.svg)
+![CompTIA Security+](assets/brand/cert-secplus.svg)
+![CompTIA CSAP](assets/brand/cert-csap.svg)
+![Automox Pro](assets/brand/cert-automox.svg)
+![Tenable MSSP Practitioner](assets/brand/cert-tenable.svg)
+![SentinelOne Core Support Professional](assets/brand/cert-sentinelone.svg)
+![In progress: ISACA CISA, 2027](assets/brand/cert-cisa.svg)
