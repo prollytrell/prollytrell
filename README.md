@@ -1,15 +1,19 @@
+<div align="center">
+
 # Hey, I'm Terrell — Rell works too 👋
 
 **Security analyst, builder, creator, and serial rabbit-hole explorer.**
 
 I investigate threats, automate the repetitive stuff, build things from scratch, and explain what I learn along the way.
 
-By day, I work where security operations, vulnerability management, GRC, and automation overlap. Outside of that, I'm building Grenyion Advisory, creating cyber and tech content, tinkering with home labs and PCs, and probably planning my next trip.
+By day, I work where security operations, vulnerability management, GRC, and automation overlap. Outside of that, I'm building Grenyion Advisory, creating cyber and tech content, working out, tinkering with home labs and PCs, and probably planning my next trip.
 
-[![Portfolio: terrellgrenyion.com](assets/badges/portfolio.svg)](https://www.terrellgrenyion.com)
-[![Grenyion Advisory: grenyionadvisory.com](assets/badges/grenyion-advisory.svg)](https://grenyionadvisory.com)
-[![LinkedIn: terrell-grenyion](assets/badges/linkedin.svg)](https://www.linkedin.com/in/terrell-grenyion)
-[![Blog on Substack](assets/badges/substack.svg)](https://terrellgrenyion.substack.com)
+<a href="https://www.terrellgrenyion.com"><img src="assets/badges/portfolio.svg" alt="Portfolio: terrellgrenyion.com"></a>
+<a href="https://grenyionadvisory.com"><img src="assets/badges/grenyion-advisory.svg" alt="Grenyion Advisory: grenyionadvisory.com"></a>
+<a href="https://www.linkedin.com/in/terrell-grenyion"><img src="assets/badges/linkedin.svg" alt="LinkedIn: terrell-grenyion"></a>
+<a href="https://terrellgrenyion.substack.com"><img src="assets/badges/substack.svg" alt="Blog on Substack"></a>
+
+</div>
 
 **Jump to:** [Projects](#projects) · [What I work on](#what-i-work-on) · [Beyond the keyboard](#beyond-the-keyboard) · [Certifications](#certifications)
 
@@ -18,27 +22,21 @@ By day, I work where security operations, vulnerability management, GRC, and aut
 ## Projects
 
 ### Work, security & labs
-Most client work stays confidential, so the write-ups leave names and identifying details out. Field-related lab work lives here too.
+Field-related builds, from work and from my own lab.
 
 | Project | What it does |
 |---|---|
-| **[Critical function & light BIA](https://www.terrellgrenyion.com/projects/)** | Critical-function and business-impact assessment for a global NGO, run from a structured discovery session ([deliverables](https://github.com/prollytrell/rell-portfolio-deliverables#critical-function--light-bia-assessment-global-ngo-volunteer)) |
-| **[public_s3-check](https://github.com/prollytrell/public_s3-check)** | Rego/Conftest policy that blocks publicly readable S3 buckets before they're deployed, mapped to NIST 800-53, CIS and SOC 2 |
-| **[Automox remediation worklets](https://www.terrellgrenyion.com/projects/)** | Reusable PowerShell worklets that fix vulnerability findings across client fleets |
-| **[AI-assisted SOAR playbooks](https://www.terrellgrenyion.com/projects/)** | Google SecOps playbooks where AI gathers evidence and summarizes, and analysts validate |
-| **[SOC training simulator](https://www.terrellgrenyion.com/projects/)** | SentinelOne-style alert investigation game, packaged as SCORM for training |
-| **[Wazuh security homelab](https://www.terrellgrenyion.com/projects/)** | Wazuh SIEM with Windows 11 and Ubuntu endpoints for detection and file-integrity testing |
+| **Continuous Compliance Lab** <sub>🚧 in progress</sub> | Continuous compliance pipeline on Google Cloud: Terraform infrastructure, automated CIS benchmark checks mapped to SOC 2, NIST 800-53 and ISO 27001, CI/CD policy enforcement with Checkov, real-time drift detection, and an audit evidence dashboard |
 
 ### Academic
 Graduate and undergraduate work from Kennesaw State University.
 
 | Project | What it does |
 |---|---|
-| **[Responsible enterprise AI framework](https://www.terrellgrenyion.com/grc-ai-whitepaper/)** | White paper with an AI governance mini-framework and control table |
-| **[Healthcare risk management program](https://github.com/prollytrell/rell-portfolio-deliverables#healthcare-risk-management-program-clearwater-irm)** | Asset inventory, weighted ranking, Clearwater IRM risk ratings and risk responses, plus an issue-specific security policy |
-| **[Business impact analysis](https://github.com/prollytrell/rell-portfolio-deliverables#business-impact-analysis)** | BIA for a multi-department enterprise: critical processes, downtime tolerance and recovery priorities |
-| **[Firewall & VPN policy review](https://github.com/prollytrell/rell-portfolio-deliverables#firewall--vpn-policy-modernization-review)** | Review of fragmented firewall and VPN policies with a modernized, zero-trust ISSP outline |
-| **[Vulnerability assessment](https://github.com/prollytrell/rell-portfolio-deliverables#vulnerability-assessment)** | Discovery and CVSS-prioritized findings on hidden Linux and Windows systems |
+| **[Healthcare Risk Management Program Using Clearwater IRM](https://www.terrellgrenyion.com/projects/#healthcare-risk-management)** | Asset inventory, weighted asset ranking, Clearwater IRM risk ratings and risk responses for a fictional healthcare system, plus an issue-specific security policy |
+| **[Business Impact Analysis for Multi-Department Enterprise](https://www.terrellgrenyion.com/projects/#business-impact-analysis)** | BIA covering critical processes, downtime tolerance and recovery priorities across departments |
+| **[Firewall & VPN Policy Modernization Review](https://www.terrellgrenyion.com/projects/#firewall-vpn-policy-review)** | Review of fragmented firewall and VPN policies with a modernized, zero-trust ISSP outline |
+| **[Vulnerability Assessment of Hidden Linux & Windows Systems](https://www.terrellgrenyion.com/projects/#vulnerability-assessment)** | Discovery and CVSS-prioritized findings on hidden Linux and Windows systems |
 
 ### Personal / just because
 I have a habit of turning curiosity into projects. Expect home-lab experiments, custom-PC notes, creator tools, and whatever rabbit hole wins that week. More repos are on the way.
