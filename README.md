@@ -29,12 +29,12 @@ Field-related builds, from work and from my own lab.
 <td>
 
 **🧭 Continuous Compliance Lab** &nbsp;`🚧 in progress`  
-<sub>GRC ENGINEERING • CLOUD SECURITY · 2026</sub>
+<sub>GRC ENGINEERING • SOC 2 READINESS · 2026</sub>
 
-A pipeline that checks a Google Cloud environment against its controls on every change, not once a year. Infrastructure is defined in Terraform, CIS benchmark checks run automatically and save timestamped evidence, noncompliant changes get blocked in CI/CD, and drift alerts fire the moment something like a public bucket appears.
+A simulated SOC 2 audit for a fictional healthcare SaaS company on Google Cloud. SOC 2 controls define what has to be proven, CIS benchmark checks test it, and every check keeps the full timestamped population as signed, retention-locked evidence. Noncompliant changes get blocked in CI/CD, changes are caught the moment they happen, and a 90-day observation window simulates a Type 2.
 
-**Built with** &nbsp;`Terraform` `Python` `GitHub Actions` `Checkov` `Prowler` `Cloud Audit Logs` `Streamlit`  
-**Mapped to** &nbsp;CIS GCP Benchmark · SOC 2 · NIST 800-53 · ISO 27001
+**Built with** &nbsp;`Terraform` `Python` `GitHub Actions` `Checkov` `Prowler` `Cloud KMS` `Cloud Asset Inventory` `Pub/Sub` `Cloud Run` `Eramba`  
+**Mapped to** &nbsp;SOC 2 Trust Services Criteria · NIST CSF · tested with CIS GCP Benchmark checks
 
 </td>
 </tr>
