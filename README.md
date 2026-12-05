@@ -92,17 +92,17 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 **🖥️ Main rig**  
 <sub>VIDEO • 3D • GAMING • STREAMING · HOME LAB HOST</sub>
 
-| Part | Model |
-|---|---|
-| CPU | AMD Ryzen 9 9950X3D |
-| GPU | Gigabyte Radeon RX 9060 XT<br>GAMING OC 16 GB |
-| Memory | G.Skill Flare X5 32 GB (2×16 GB)<br>DDR5-6000 CL36, EXPO |
-| Motherboard | Gigabyte X870E AORUS<br>ELITE WIFI7 ICE |
-| Cooling | Corsair NAUTILUS 360 RS ARGB<br>front-mounted intake |
-| Power | Corsair RM850x<br>850 W, fully modular |
-| Storage | Samsung 990 EVO Plus 2 TB NVMe<br>Samsung 860 EVO 500 GB SSD<br>WD Blue 1 TB HDD |
-| Case | Fractal Design North (white) |
-| OS | Windows 11 (990 EVO Plus)<br>Fedora (860 EVO) |
+Built for video editing, 3D, gaming and streaming. It also hosts my home lab, with Windows 11 and Fedora on separate drives.
+
+- **CPU:** AMD Ryzen 9 9950X3D
+- **GPU:** Gigabyte Radeon RX 9060 XT GAMING OC 16 GB
+- **Memory:** G.Skill Flare X5 32 GB (2×16 GB) DDR5-6000 CL36, EXPO
+- **Motherboard:** Gigabyte X870E AORUS ELITE WIFI7 ICE
+- **Cooling:** Corsair NAUTILUS 360 RS ARGB, front-mounted intake
+- **Power:** Corsair RM850x, 850 W, fully modular
+- **Storage:** Samsung 990 EVO Plus 2 TB NVMe · Samsung 860 EVO 500 GB SSD · WD Blue 1 TB HDD
+- **Case:** Fractal Design North (white)
+- **OS:** Windows 11 (990 EVO Plus) · Fedora (860 EVO)
 
 </td>
 <td width="50%" valign="top">
@@ -110,18 +110,18 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 **🧰 The original**  
 <sub>PREVIOUS BUILD · NOW BEING REPURPOSED</sub>
 
-| Part | Model |
-|---|---|
-| CPU | Intel Core i5-9600KF |
-| GPU | NVIDIA GeForce<br>RTX 2060 SUPER 8 GB |
-| Memory | 32 GB DDR4-3200 |
-| Motherboard | ASUS PRIME Z390-P |
-| Cooling | DeepCool LS520 240 mm AIO |
-| Power | High Power 650 W<br>80 Plus Gold |
-| Storage | Samsung 990 1 TB NVMe |
-| Wi-Fi | TP-Link Archer TX3000E<br>(Wi-Fi 6) |
-| Case | be quiet! Pure Base 500 TG |
-| OS | Windows 11 |
+My previous build. Its drives moved to the new rig, and it got a fresh Samsung 990 NVMe, Windows 11 and a Wi-Fi 6 card.
+
+- **CPU:** Intel Core i5-9600KF
+- **GPU:** NVIDIA GeForce RTX 2060 SUPER 8 GB
+- **Memory:** 32 GB DDR4-3200
+- **Motherboard:** ASUS PRIME Z390-P
+- **Cooling:** DeepCool LS520 240 mm AIO
+- **Power:** High Power 650 W, 80 Plus Gold
+- **Storage:** Samsung 990 1 TB NVMe
+- **Wi-Fi:** TP-Link Archer TX3000E (Wi-Fi 6)
+- **Case:** be quiet! Pure Base 500 TG
+- **OS:** Windows 11
 
 </td>
 </tr>
