@@ -56,7 +56,8 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 | **Cloud & frameworks** | Google Cloud security · NIST CSF · NIST SP 800-53 · CIS Controls · SOC 2 · CMMC |
 
 **Tools I reach for:** Google SecOps · SentinelOne · Automox · Tenable · Wazuh · Clearwater IRM  
-**Languages:** PowerShell · Python · SQL  
+**Languages:** PowerShell · Python · Bash · SQL  
+**Platforms:** Linux (Fedora, Ubuntu) · Windows · Google Cloud  
 **Education:** M.S. Information Systems · B.S. Cybersecurity, Kennesaw State University
 
 ---
