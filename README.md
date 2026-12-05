@@ -51,12 +51,12 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 | **Security operations** | Lead Security Analyst at an MSSP · investigations · live troubleshooting · incident coordination · client communication · analyst mentoring |
 | **GRC & risk** | SOC 2 and CMMC audit support · policies people can actually follow · risk assessments · BIA · security awareness |
 | **Vulnerability management** | Automox and Tenable program ownership · PowerShell remediation · risk-based prioritization beyond the CVSS score |
-| **Automation & engineering** | Rego/Conftest policy as code · AI-assisted Google SOAR playbooks · practical controls that can be tested continuously |
+| **Automation & engineering** | AI-assisted Google SOAR playbooks · practical controls that can be tested continuously |
 | **Teaching & content** | Hands-on SOC training · technical writing · cyber and general-tech content that makes complicated topics easier to understand |
 | **Cloud & frameworks** | Google Cloud security · NIST CSF · NIST SP 800-53 · CIS Controls · SOC 2 · CMMC |
 
 **Tools I reach for:** Google SecOps · SentinelOne · Automox · Tenable · Wazuh · Clearwater IRM  
-**Languages:** PowerShell · Python · Rego · SQL  
+**Languages:** PowerShell · Python · SQL  
 **Education:** M.S. Information Systems · B.S. Cybersecurity, Kennesaw State University
 
 ---
