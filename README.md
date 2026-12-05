@@ -96,7 +96,7 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 |---|---|---|
 | CPU | AMD Ryzen 9 9950X3D | Intel Core i5-9600KF |
 | GPU | Gigabyte Radeon RX 9060 XT GAMING OC 16 GB | NVIDIA GeForce RTX 2060 SUPER 8 GB |
-| Memory | G.Skill Flare X5 32 GB (2×16 GB) DDR5-6000 CL36, EXPO | 32 GB DDR4-3200 |
+| Memory | G.Skill Flare X5 32 GB (2×16 GB) DDR5-6000 CL36, EXPO | G.Skill 32 GB (2×16 GB) DDR4-3200 CL16 |
 | Motherboard | Gigabyte X870E AORUS ELITE WIFI7 ICE | ASUS PRIME Z390-P |
 | Cooling | Corsair NAUTILUS 360 RS ARGB, front-mounted intake | DeepCool LS520 240 mm AIO |
 | Power | Corsair RM850x, 850 W, fully modular | High Power 650 W, 80 Plus Gold |
