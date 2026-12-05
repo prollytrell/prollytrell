@@ -108,7 +108,7 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 
 ## Beyond the keyboard
 
-Outside of work, I'm an entrepreneur, a lifelong student, and always diving into new hobbies. Off the clock, you'll usually find me traveling, filming or editing, upgrading something, or executing another idea.
+Outside of work, I'm an entrepreneur, a lifelong student, and always diving into new hobbies. Off the clock, you'll usually find me working out, traveling, filming or editing, upgrading something, or executing another idea.
 
 ---
 
