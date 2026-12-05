@@ -85,6 +85,44 @@ Discovered hidden Linux and Windows hosts, assessed them, and ranked findings by
 ### Personal / just because
 I have a habit of turning curiosity into projects. Expect home-lab experiments, custom-PC notes, creator tools, and whatever rabbit hole wins that week. More repos are on the way.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🖥️ Main rig**  
+<sub>VIDEO • 3D • GAMING • STREAMING · HOME LAB HOST</sub>
+
+| Part | Model |
+|---|---|
+| CPU | AMD Ryzen 9 9950X3D |
+| GPU | AMD Radeon RX 9060 XT 16 GB |
+| Memory | 32 GB DDR5-6000 |
+| Motherboard | Gigabyte X870E AORUS ELITE WIFI7 ICE |
+| Cooling | Corsair NAUTILUS 360 AIO |
+| Power | Corsair RM850e (850 W) |
+| Case | Fractal Design North |
+| OS | Fedora + Windows 11 |
+
+</td>
+<td width="50%" valign="top">
+
+**🧰 The original**  
+<sub>PREVIOUS BUILD · NOW BEING REPURPOSED</sub>
+
+| Part | Model |
+|---|---|
+| CPU | Intel Core i7-9700KF |
+| GPU | NVIDIA GeForce RTX 2060 SUPER |
+| Memory | 32 GB DDR4-3200 |
+| Motherboard | ASUS PRIME Z390-P |
+| Storage | Samsung NVMe SSD |
+| Power | High Power 650 W |
+| Case | be quiet! Pure Base 500 TG |
+| OS | Windows 11 |
+
+</td>
+</tr>
+</table>
 
 ---
 
