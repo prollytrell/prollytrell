@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Terrell — Rell works too 👋
+# What's Up 🫱🏿‍🫲🏻 I'm Rell
 
 **Security analyst, builder, creator, and serial rabbit-hole explorer.**
 
