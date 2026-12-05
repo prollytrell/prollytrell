@@ -1,6 +1,6 @@
 <div align="center">
 
-# What's Up 🫱🏿‍🫲🏻 I'm Rell
+# What's Up 🤝🏿 I'm Rell
 
 **Security analyst, builder, creator, and serial rabbit-hole explorer.**
 
