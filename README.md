@@ -24,19 +24,63 @@ By day, I work where security operations, vulnerability management, GRC, and aut
 ### Work, security & labs
 Field-related builds, from work and from my own lab.
 
-| Project | What it does |
-|---|---|
-| **Continuous Compliance Lab** <sub>🚧 in progress</sub> | Continuous compliance pipeline on Google Cloud: Terraform infrastructure, automated CIS benchmark checks mapped to SOC 2, NIST 800-53 and ISO 27001, CI/CD policy enforcement with Checkov, real-time drift detection, and an audit evidence dashboard |
+<table>
+<tr>
+<td>
+
+**🧭 Continuous Compliance Lab** &nbsp;`🚧 in progress`  
+<sub>GRC ENGINEERING • CLOUD SECURITY · 2026</sub>
+
+A pipeline that checks a Google Cloud environment against its controls on every change, not once a year. Infrastructure is defined in Terraform, CIS benchmark checks run automatically and save timestamped evidence, noncompliant changes get blocked in CI/CD, and drift alerts fire the moment something like a public bucket appears.
+
+**Built with** &nbsp;`Terraform` `Python` `GitHub Actions` `Checkov` `Prowler` `Cloud Audit Logs` `Streamlit`  
+**Mapped to** &nbsp;CIS GCP Benchmark · SOC 2 · NIST 800-53 · ISO 27001
+
+</td>
+</tr>
+</table>
 
 ### Academic
 Graduate and undergraduate work from Kennesaw State University.
 
-| Project | What it does |
-|---|---|
-| **[Healthcare Risk Management Program Using Clearwater IRM](https://www.terrellgrenyion.com/projects/#healthcare-risk-management)** | Asset inventory, weighted asset ranking, Clearwater IRM risk ratings and risk responses for a fictional healthcare system, plus an issue-specific security policy |
-| **[Business Impact Analysis for Multi-Department Enterprise](https://www.terrellgrenyion.com/projects/#business-impact-analysis)** | BIA covering critical processes, downtime tolerance and recovery priorities across departments |
-| **[Firewall & VPN Policy Modernization Review](https://www.terrellgrenyion.com/projects/#firewall-vpn-policy-review)** | Review of fragmented firewall and VPN policies with a modernized, zero-trust ISSP outline |
-| **[Vulnerability Assessment of Hidden Linux & Windows Systems](https://www.terrellgrenyion.com/projects/#vulnerability-assessment)** | Discovery and CVSS-prioritized findings on hidden Linux and Windows systems |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Healthcare Risk Management Program Using Clearwater IRM](https://www.terrellgrenyion.com/projects/#healthcare-risk-management)**  
+<sub>GRC • ENTERPRISE RISK MANAGEMENT · 2025</sub>
+
+Built a risk program for a fictional healthcare system: asset inventory, weighted asset ranking, Clearwater IRM risk ratings and responses, and an issue-specific security policy.
+
+</td>
+<td width="50%" valign="top">
+
+**[Business Impact Analysis for Multi-Department Enterprise](https://www.terrellgrenyion.com/projects/#business-impact-analysis)**  
+<sub>GRC • BUSINESS CONTINUITY · 2024</sub>
+
+Mapped critical processes across departments and set downtime tolerances and recovery priorities for each.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Firewall & VPN Policy Modernization Review](https://www.terrellgrenyion.com/projects/#firewall-vpn-policy-review)**  
+<sub>GRC • POLICY ANALYSIS · 2024</sub>
+
+Reviewed fragmented firewall and VPN policies and outlined a modernized, zero-trust issue-specific security policy.
+
+</td>
+<td width="50%" valign="top">
+
+**[Vulnerability Assessment of Hidden Linux & Windows Systems](https://www.terrellgrenyion.com/projects/#vulnerability-assessment)**  
+<sub>SECURITY OPERATIONS • VULNERABILITY MANAGEMENT · 2024</sub>
+
+Discovered hidden Linux and Windows hosts, assessed them, and ranked findings by CVSS so fixes could be prioritized.
+
+</td>
+</tr>
+</table>
 
 ### Personal / just because
 I have a habit of turning curiosity into projects. Expect home-lab experiments, custom-PC notes, creator tools, and whatever rabbit hole wins that week. More repos are on the way.
