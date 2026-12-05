@@ -115,6 +115,7 @@ I have a habit of turning curiosity into projects. Expect home-lab experiments, 
 | GPU | NVIDIA GeForce RTX 2060 SUPER |
 | Memory | 32 GB DDR4-3200 |
 | Motherboard | ASUS PRIME Z390-P |
+| Cooling | DeepCool AIO liquid cooler |
 | Storage | Samsung 990 1 TB NVMe (PCIe 4.0) |
 | Power | High Power 650 W |
 | Case | be quiet! Pure Base 500 TG |
